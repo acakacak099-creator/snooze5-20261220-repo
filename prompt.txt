@@ -1,0 +1,1 @@
+Build a fresh entry for the make.fun bounty "The Funniest One-Line Text From Your Alarm Clock After the Fifth Snooze": one funny line under 140 characters that the alarm clock would text its owner after the fifth snooze, with a concrete morning detail. Program writes /output/entry.txt.
